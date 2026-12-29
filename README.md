@@ -4,8 +4,6 @@
 </div>
 <div align="center">
 
-# 🦋 Enhanced Thyroid Anomaly Prediction
-
 ### Comparative Analysis of Autoencoder & LightGBM for Improved Diagnostic Accuracy
 
 <br>
