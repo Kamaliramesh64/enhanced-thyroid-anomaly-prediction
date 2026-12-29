@@ -86,33 +86,49 @@ Independent samples t-test results:
 
 **Finding:** The difference in mean accuracy between Autoencoder and LightGBM was statistically significant (p < 0.001).
 
+
 ## 🖼️ Research Visualizations
 
-The following sections will contain the original research poster and statistical results.
+The following sections showcase the original research poster, model performance results and statistical analysis.
 
 ### Research Poster
 
-<!-- Add poster image here -->
+<div align="center">
+  <img src="poster/project-poster.png" width="90%" alt="Thyroid Research Poster">
+</div>
 
 ### Model Performance Comparison
 
-<!-- Add bar graph here -->
+<div align="center">
+  <img src="results/bar-graph.png" width="85%" alt="Model Performance Bar Graph">
+  <br><br>
+  <img src="results/model-comparison.png" width="85%" alt="Model Comparison">
+</div>
 
 ### Confusion Matrix
 
-<!-- Add confusion matrices here -->
+<div align="center">
+  <img src="results/confusion-matrix.png" width="85%" alt="Confusion Matrix">
+</div>
 
 ### ROC Curve
 
-<!-- Add ROC curve here -->
+<div align="center">
+  <img src="results/roc-curve.png" width="85%" alt="ROC Curve">
+</div>
 
 ### Group Statistics
 
-<!-- Add group statistics table image here -->
+<div align="center">
+  <img src="results/group-statistics.png" width="85%" alt="Group Statistics">
+</div>
 
 ### Independent Samples T-Test
 
-<!-- Add independent samples t-test table image here -->
+<div align="center">
+  <img src="results/independent-t-test.png" width="85%" alt="Independent Samples T-Test">
+</div>
+
 
 ## 💡 Key Findings
 
