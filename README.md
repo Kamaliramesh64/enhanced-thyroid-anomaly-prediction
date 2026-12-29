@@ -1,5 +1,8 @@
 
 <div align="center">
+  <img src="assets/project-banner.svg" width="100%" alt="Enhanced Thyroid Anomaly Prediction Banner">
+</div>
+<div align="center">
 
 # 🦋 Enhanced Thyroid Anomaly Prediction
 
